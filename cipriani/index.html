@@ -8,13 +8,13 @@
 <meta name="description" content="Private access to Cipriani Residences Miami in Brickell: 80 stories, 397 residences and dining by Cipriani. Request floor plans, pricing and availability.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&family=IBM+Plex+Mono:wght@400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Jost:wght@300;400;500&family=IBM+Plex+Mono:wght@400&display=swap">
 <link rel="preload" as="image" href="img/crown.jpg">
 <style>
 :root{
   --lacquer:#10291f;--lacquer-2:#173a2d;--stone:#f3f2ee;--paper:#fff;--ink:#121a16;--muted:#56625c;
   --brass:#b38b4d;--brass-dk:#8a6a36;--brass-lt:#d9bd8c;--line:#d8d6cf;--on-dark:#ece9e1;--on-dark-muted:#a9b5ae;
-  --display:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
+  --display:"Playfair Display",Georgia,"Times New Roman",serif;
   --body:"Jost","Avenir Next","Helvetica Neue",Arial,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
   color-scheme:light;
@@ -26,7 +26,7 @@ img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 .wrap{max-width:1200px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
 @media (min-width:700px){.wrap{padding-left:28px;padding-right:28px}}
-h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;line-height:1.08;text-wrap:balance}
+h1,h2,h3{font-family:var(--display);font-weight:500;margin:0;line-height:1.08;text-wrap:balance}
 .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-dk);margin:0 0 14px}
 .dark{background:var(--lacquer);color:var(--on-dark)}
 .dark .eyebrow{color:var(--brass-lt)}
@@ -52,7 +52,7 @@ section{padding-block:96px}
 header.nav{position:sticky;top:0;z-index:20;background:rgba(16,41,31,.96);color:var(--on-dark);border-bottom:1px solid rgba(217,189,140,.25);backdrop-filter:blur(6px)}
 header.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
 .mark{font-family:var(--display);font-size:20px;letter-spacing:.04em;text-decoration:none;white-space:nowrap}
-.mark i{color:var(--brass-lt);padding-left:.25em}
+.mark i{color:var(--brass-lt);padding-left:.25em;font-style:normal}
 nav.links{display:flex;gap:24px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
 nav.links a{text-decoration:none;opacity:.85}
 nav.links a:hover{opacity:1;color:var(--brass-lt)}
@@ -64,7 +64,7 @@ header .btn{padding:10px 18px;font-size:12px}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,41,31,.92) 0%,rgba(16,41,31,.72) 45%,rgba(16,41,31,.2) 100%)}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:56px;align-items:center;padding-block:88px 72px;min-height:calc(100svh - 58px)}
 .hero h1{font-size:clamp(44px,6vw,84px);letter-spacing:-.01em}
-.hero h1 em{color:var(--brass-lt)}
+.hero h1 em{color:var(--brass-lt);font-style:normal}
 .hero .lede{font-size:19px;max-width:32em;margin:24px 0 30px;color:#d8ded9}
 .hero .addr{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass-lt);margin:0 0 18px}
 .hero .row{display:flex;flex-wrap:wrap;gap:12px}
@@ -270,7 +270,7 @@ dialog button{position:absolute;top:8px;right:8px;background:var(--lacquer);colo
       </ul>
     </div>
     <div class="media">
-      <img src="img/restaurant.jpg" alt="Residents' restaurant opening onto the pool deck, catered by Cipriani" loading="lazy" width="2200" height="1515">
+      <img src="img/restaurant.jpg" alt="Residents' restaurant opening onto the pool deck, catered by Cipriani" loading="lazy" width="2200" height="1445">
       <p class="cap">Residents' dining · artist rendering</p>
     </div>
   </div>
