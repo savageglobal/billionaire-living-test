@@ -252,6 +252,10 @@ form.sub .ok,form.sub .err{margin-top:12px;text-align:left}
 .contact2 h2{font-size:clamp(34px,4.6vw,58px)}
 @media (max-width:860px){.work,.contact2{grid-template-columns:1fr;gap:36px}}
 @media (max-width:520px){form.sub{flex-direction:column}}
+
+footer .links2{display:flex;flex-wrap:wrap;gap:22px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 20px}
+footer .links2 a{color:var(--brass-lt);text-decoration:none}footer .links2 a:hover{text-decoration:underline}
+.consent a{color:inherit}
 </style>
 </head>
 <body>
@@ -344,7 +348,7 @@ form.sub .ok,form.sub .err{margin-top:12px;text-align:left}
       </form>
       <p class="err" id="s-err" hidden></p>
       <div class="ok" id="s-ok" hidden></div>
-      <p class="consent" style="margin-top:14px">By subscribing, you agree to receive emails from Billionaire Livin. Unsubscribe any time.</p>
+      <p class="consent" style="margin-top:14px">By subscribing, you agree to receive emails from Billionaire Livin. Unsubscribe any time. See our <a href="privacy/">Privacy Policy</a>.</p>
     </div>
   </div>
 </section>
@@ -365,7 +369,7 @@ form.sub .ok,form.sub .err{margin-top:12px;text-align:left}
       <div class="full" style="grid-column:1/-1"><label class="f" for="f-msg">How can we help?</label><textarea id="f-msg"></textarea></div>
       <p class="err" id="err" hidden></p>
       <div style="grid-column:1/-1"><button class="btn" type="submit">Send</button></div>
-      <p class="consent" style="grid-column:1/-1">By submitting, you agree to be contacted by Billionaire Livin by call, email and text. Consent is not a condition of purchase. Message and data rates may apply. Reply STOP to opt out.</p>
+      <p class="consent" style="grid-column:1/-1">By submitting, you agree to be contacted by Billionaire Livin by call, email and text. Consent is not a condition of purchase. Message and data rates may apply. Reply STOP to opt out. See our <a href="privacy/">Privacy Policy</a>.</p>
       <div class="ok" id="ok" hidden></div>
     </form>
   </div>
@@ -378,6 +382,7 @@ form.sub .ok,form.sub .err{margin-top:12px;text-align:left}
       <span class="mark">Billionaire<i>Livin</i></span>
       <span class="broker" style="font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-lt)">Dezer Platinum Realty</span>
     </div>
+    <p class="links2"><a href="./">Home</a><a href="cipriani/">Cipriani Residences</a><a href="privacy/">Privacy Policy</a></p>
     <p>Billionaireliving.com is not, nor does it represent to be the developer of the project or projects featured on this, or any of its other websites or landing pages. All material presented herein is intended for informational purposes only. Information is compiled from sources deemed reliable but is subject to errors, omissions, changes in price, condition, sale, or withdrawal without notice. Any marketing material found herein has been provided by the developer and billionaireliving.com is not responsible for any inaccuracies or misrepresentations. Details shared on this website or in any communication with potential buyers are subject to change at any moment, including, but not limited to pricing and inventory. No statement is made as to the accuracy of any description. All measurements and square footage are approximate. This is not intended to solicit properties already listed. Nothing herein shall be construed as legal, accounting or other professional advice outside the realm of real estate brokerage. This is not the official developer website.</p>
     <p>ORAL REPRESENTATIONS CANNOT BE RELIED UPON AS CORRECTLY STATING THE REPRESENTATIONS OF THE DEVELOPER. FOR CORRECT REPRESENTATIONS, MAKE REFERENCE TO THE DOCUMENTS REQUIRED BY SECTION 718.503, FLORIDA STATUTES, TO BE FURNISHED BY A DEVELOPER TO A BUYER OR LESSEE. These materials are not intended to be an offer to sell, or solicitation to buy a unit in the condominium. Such an offering shall only be made pursuant to the prospectus (offering circular) for the condominium and no statements should be relied upon unless made in the prospectus or in the applicable purchase agreement. In no event shall any solicitation, offer or sale of a unit in the condominium be made in, or to residents of, any state or country in which such activity would be unlawful.</p>
     <p>Equal Housing Opportunity.</p>
@@ -391,14 +396,14 @@ form.sub .ok,form.sub .err{margin-top:12px;text-align:left}
     e.preventDefault();
     var m=document.getElementById('s-email'),err=document.getElementById('s-err'),ok=document.getElementById('s-ok');
     if(!valid(m.value)){err.textContent='Add a valid email, for example name@domain.com.';err.hidden=false;m.focus();return}
-    err.hidden=true;ok.textContent='Test mode. This form is not connected yet.';ok.hidden=false;
+    err.hidden=true;location.href='thank-you/?from=subscribe&test=1';
   });
   document.getElementById('inquiry').addEventListener('submit',function(e){
     e.preventDefault();
     var err=document.getElementById('err'),n=document.getElementById('f-name'),m=document.getElementById('f-email');
     if(!n.value.trim()){err.textContent='Add your name so we know who to reply to.';err.hidden=false;n.focus();return}
     if(!valid(m.value)){err.textContent='Add a valid email, for example name@domain.com.';err.hidden=false;m.focus();return}
-    err.hidden=true;var ok=document.getElementById('ok');ok.textContent='Test mode. This form is not connected yet.';ok.hidden=false;
+    err.hidden=true;location.href='thank-you/?from=contact&test=1';
   });
 })();
 </script>

@@ -187,6 +187,10 @@ dialog::backdrop{background:rgba(8,18,14,.88)}
 dialog img{max-height:86vh;width:auto;max-width:100%;margin:0 auto}
 dialog button{position:absolute;top:8px;right:8px;background:var(--lacquer);color:#fff;border:1px solid var(--brass-lt);font:inherit;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;cursor:pointer}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gallery img{transition:none}}
+
+footer .links2{display:flex;flex-wrap:wrap;gap:22px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 20px}
+footer .links2 a{color:var(--brass-lt);text-decoration:none}footer .links2 a:hover{text-decoration:underline}
+.consent a{color:inherit}
 </style>
 </head>
 <body>
@@ -239,7 +243,7 @@ dialog button{position:absolute;top:8px;right:8px;background:var(--lacquer);colo
           </select></div>
         <p class="err full" id="err" hidden></p>
         <div class="full"><button class="btn" type="submit">Send me the price list</button></div>
-        <p class="consent full">By submitting, you agree to be contacted by Billionaire Livin by call, email and text about Cipriani Residences Miami. Consent is not a condition of purchase. Message and data rates may apply. Reply STOP to opt out.</p>
+        <p class="consent full">By submitting, you agree to be contacted by Billionaire Livin by call, email and text about Cipriani Residences Miami. Consent is not a condition of purchase. Message and data rates may apply. Reply STOP to opt out. See our <a href="../privacy/">Privacy Policy</a>.</p>
         <div class="ok full" id="ok" hidden></div>
       </form>
     </div>
@@ -445,6 +449,7 @@ dialog button{position:absolute;top:8px;right:8px;background:var(--lacquer);colo
       <a class="mark" href="../">Billionaire<i>Livin</i></a>
       <span class="broker" style="font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-lt)">Dezer Platinum Realty</span>
     </div>
+    <p class="links2"><a href="../">Home</a><a href="../cipriani/">Cipriani Residences</a><a href="../privacy/">Privacy Policy</a></p>
     <p>Billionaireliving.com is not, nor does it represent to be the developer of the project or projects featured on this, or any of its other websites or landing pages. All material presented herein is intended for informational purposes only. Information is compiled from sources deemed reliable but is subject to errors, omissions, changes in price, condition, sale, or withdrawal without notice. Any marketing material found herein has been provided by the developer and billionaireliving.com is not responsible for any inaccuracies or misrepresentations. Details shared on this website or in any communication with potential buyers are subject to change at any moment, including, but not limited to pricing and inventory. No statement is made as to the accuracy of any description. All measurements and square footage are approximate. This is not intended to solicit properties already listed. Nothing herein shall be construed as legal, accounting or other professional advice outside the realm of real estate brokerage. This is not the official developer website.</p>
     <p>ORAL REPRESENTATIONS CANNOT BE RELIED UPON AS CORRECTLY STATING THE REPRESENTATIONS OF THE DEVELOPER. FOR CORRECT REPRESENTATIONS, MAKE REFERENCE TO THE DOCUMENTS REQUIRED BY SECTION 718.503, FLORIDA STATUTES, TO BE FURNISHED BY A DEVELOPER TO A BUYER OR LESSEE. These materials are not intended to be an offer to sell, or solicitation to buy a unit in the condominium. Such an offering shall only be made pursuant to the prospectus (offering circular) for the condominium and no statements should be relied upon unless made in the prospectus or in the applicable purchase agreement. In no event shall any solicitation, offer or sale of a unit in the condominium be made in, or to residents of, any state or country in which such activity would be unlawful.</p>
     <p>Exclusive sales and marketing for the developer by Fortune Development Sales. No real estate broker or salesperson is authorized to make any representations or other statements regarding this project, and no agreements with, deposits paid to or other arrangements made with any real estate broker are or shall be binding on the Developer. Warning: the California Department of Real Estate has not inspected, examined, or qualified this offering. This advertisement is a solicitation for the sale of units in 1420 S. Miami Avenue Condominium. N.J. Registration No. 24-04-0005.</p>
@@ -487,8 +492,7 @@ dialog button{position:absolute;top:8px;right:8px;background:var(--lacquer);colo
     if(p.value.replace(/\D/g,'').length<7){err.textContent='Add a phone number so we can send the price list by text too.';err.hidden=false;p.focus();return}
     err.hidden=true;
     var ok=document.getElementById('ok');
-    ok.textContent='Test mode: this form is not connected yet. On the live page, your request goes straight to our team and you get the price list the same business day.';
-    ok.hidden=false;
+    location.href='../thank-you/?from=cipriani&test=1';
   });
 })();
 </script>
